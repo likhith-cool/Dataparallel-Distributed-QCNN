@@ -1,0 +1,1 @@
+# Dataparallel-Distributed-QCNN
